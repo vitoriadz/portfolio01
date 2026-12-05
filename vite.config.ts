@@ -12,11 +12,11 @@ export default defineConfig(({ mode }) => {
   // .figma/make/deploy-preview passes `--mode development` for cached-preview builds.
   const emitSourcemaps = mode === 'development'
 
-  return {
+ return {
     base: process.env.FIGMA_PUBLIC_URL
       ? `${process.env.FIGMA_PUBLIC_URL}/`
-      : process.env.GITHUB_ACTIONS
-        ? './'
+      : mode === 'production'
+        ? '/portfolio01/'
         : '/',
     build: {
       sourcemap: emitSourcemaps ? 'inline' : false,
