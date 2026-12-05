@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Poppins:Bold';
+  src: url('https://static.figma.com/font/Poppins-Bold_6') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Poppins:ExtraBold Italic';
+  src: url('https://static.figma.com/font/Poppins-ExtraBoldItalic_4') format('woff2');
+  font-style: italic;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Poppins:ExtraBold';
+  src: url('https://static.figma.com/font/Poppins-ExtraBold_4') format('woff2');
+  font-style: normal;
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Poppins:Light';
+  src: url('https://static.figma.com/font/Poppins-Light_6') format('woff2');
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: 'Poppins:Medium';
+  src: url('https://static.figma.com/font/Poppins-Medium_6') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Poppins:Regular';
+  src: url('https://static.figma.com/font/Poppins-Regular_6') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Poppins:SemiBold Italic';
+  src: url('https://static.figma.com/font/Poppins-SemiBoldItalic_4') format('woff2');
+  font-style: italic;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Poppins:SemiBold';
+  src: url('https://static.figma.com/font/Poppins-SemiBold_6') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Tillana:Regular';
+  src: url('https://static.figma.com/font/Tillana-Regular_1') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-width: 320px;
+    background: #4c050d;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid #b7d9fe;
+    outline-offset: 4px;
+  }
+}
+
+.design-viewport {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: #4c050d;
+}
+
+.design-canvas {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform-origin: top center;
+  translate: -50% 0;
+}
+
+/* The imported Times New Roman composite faces are unavailable in this file. */
+[class*="font-['Times_New_Roman"] {
+  font-family: 'Times New Roman', Times, serif;
+}
